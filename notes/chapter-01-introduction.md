@@ -1,7 +1,7 @@
 # Chapter 01: Introduction to TypeScript
 
-> **Started:** 2026-11-09
-> **Status:** In progress (notes done; mini project and assessment still to do)
+> **Started:** 2026-11-09 <br>
+> **Status:** In progress (notes done; mini project and assessment still to do) <br>
 > **Folder:** `01-fundamentals/chapter-01-introduction`
 
 ---
@@ -264,8 +264,7 @@ chapter-01-introduction/
 
 ## 15. Questions I still have
 
-- *(write your own questions here)*
--
+- If i want a variable to take both numeric and string value is it possible?
 
 ## 16. Quick summary
 
