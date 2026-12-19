@@ -265,6 +265,7 @@ chapter-01-introduction/
 ## 15. Questions I still have
 
 - If i want a variable to take both numeric and string value is it possible?
+> We can have both number and string value in a single variable using this symbol '|' which act as 'or'. which means either number or string or both. 
 
 ## 16. Quick summary
 
