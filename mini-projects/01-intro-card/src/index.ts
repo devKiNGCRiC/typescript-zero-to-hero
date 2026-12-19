@@ -4,7 +4,7 @@ const studentName: string = "KiNG";
 const studentAge: number = 22;
 const studentIsLearning: boolean = true;
 const studentGoal: string = "Build real-world apps with TypeScript";
-const studentCity: String = "Chennai"
+const studentCity: string = "Chennai";
 const learningDays: number = 28;
 
 function daysToWeeks (days: number): number {
@@ -12,8 +12,8 @@ function daysToWeeks (days: number): number {
 }
 
 // Every input has a type, and the function promise to return a string 
-function createCard(fullName: string, age: number, isLearning: boolean, goal: string, city: String, days: number): string {
-    const line: string = "==================================================="
+function createCard(fullName: string, age: number, isLearning: boolean, goal: string, city: String, weeks: number): string {
+    const line: string = "===================================================";
     
     const status: string = isLearning ? "Learning TypeScript" : "Taking a Break"; 
     return `
@@ -25,7 +25,7 @@ function createCard(fullName: string, age: number, isLearning: boolean, goal: st
     Status              : ${status}
     Goal                : ${goal}
     City                : ${city}
-    Weeks of Learning   : ${days}
+    Weeks of Learning   : ${weeks}
     ${line}`;
 }
 
